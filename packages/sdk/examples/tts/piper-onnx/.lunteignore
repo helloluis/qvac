@@ -1,6 +1,0 @@
-.build/
-prebuilds/
-dist/
-qvac/
-examples/android/.gradle/
-examples/android/build/
