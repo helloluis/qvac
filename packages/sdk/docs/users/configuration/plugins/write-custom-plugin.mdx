@@ -174,3 +174,7 @@ Then reference the plugin by package name.
 - If your plugin requires model files, `createModel` consumes a resolved `modelPath`.
 - Handler requests and responses are JSON-serializable.
 - Worker/plugin code is Bare-compatible and statically importable.
+
+## Community example
+
+The independently maintained [Piper ONNX speech provider](https://github.com/helloluis/qvac-tts-piper) demonstrates Metro-safe client wrappers, worker-side native inference, and the standard QVAC speech API with single-speaker Piper voices. Its source includes the tested SDK versions and runnable Linux and Android examples.
